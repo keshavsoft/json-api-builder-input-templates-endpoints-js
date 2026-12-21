@@ -1,0 +1,599 @@
+{
+  "technology": "hono",
+  "estrees": {
+    "simple": {
+      "type": "Program",
+      "sourceType": "module",
+      "body": [
+        {
+          "type": "ImportDeclaration",
+          "specifiers": [
+            {
+              "type": "ImportSpecifier",
+              "imported": {
+                "type": "Identifier",
+                "name": "Hono"
+              },
+              "local": {
+                "type": "Identifier",
+                "name": "Hono"
+              }
+            }
+          ],
+          "source": {
+            "type": "Literal",
+            "value": "hono"
+          }
+        },
+        {
+          "type": "VariableDeclaration",
+          "kind": "const",
+          "declarations": [
+            {
+              "type": "VariableDeclarator",
+              "id": {
+                "type": "Identifier",
+                "name": "endPoints"
+              },
+              "init": {
+                "type": "NewExpression",
+                "callee": {
+                  "type": "Identifier",
+                  "name": "Hono"
+                },
+                "arguments": []
+              }
+            }
+          ]
+        },
+        {
+          "type": "ExportDefaultDeclaration",
+          "declaration": {
+            "type": "Identifier",
+            "name": "endPoints"
+          }
+        }
+      ]
+    },
+    "sendInput": {
+      "type": "Program",
+      "sourceType": "module",
+      "body": [
+        {
+          "type": "ImportDeclaration",
+          "specifiers": [
+            {
+              "type": "ImportSpecifier",
+              "imported": {
+                "type": "Identifier",
+                "name": "Hono"
+              },
+              "local": {
+                "type": "Identifier",
+                "name": "Hono"
+              }
+            }
+          ],
+          "source": {
+            "type": "Literal",
+            "value": "hono",
+            "raw": "\"hono\""
+          }
+        },
+        {
+          "type": "ExportDefaultDeclaration",
+          "declaration": {
+            "type": "FunctionDeclaration",
+            "id": {
+              "type": "Identifier",
+              "name": "endPoints"
+            },
+            "params": [
+              {
+                "type": "AssignmentPattern",
+                "left": {
+                  "type": "Identifier",
+                  "name": "input"
+                },
+                "right": {
+                  "type": "ObjectExpression",
+                  "properties": []
+                }
+              }
+            ],
+            "generator": false,
+            "async": false,
+            "expression": false,
+            "body": {
+              "type": "BlockStatement",
+              "body": [
+                {
+                  "type": "VariableDeclaration",
+                  "kind": "const",
+                  "declarations": [
+                    {
+                      "type": "VariableDeclarator",
+                      "id": {
+                        "type": "ObjectPattern",
+                        "properties": [
+                          {
+                            "type": "Property",
+                            "key": {
+                              "type": "Identifier",
+                              "name": "dataStore"
+                            },
+                            "value": {
+                              "type": "Identifier",
+                              "name": "dataStore"
+                            },
+                            "kind": "init",
+                            "method": false,
+                            "shorthand": true,
+                            "computed": false
+                          }
+                        ]
+                      },
+                      "init": {
+                        "type": "Identifier",
+                        "name": "input"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "VariableDeclaration",
+                  "kind": "const",
+                  "declarations": [
+                    {
+                      "type": "VariableDeclarator",
+                      "id": {
+                        "type": "Identifier",
+                        "name": "endPoints"
+                      },
+                      "init": {
+                        "type": "NewExpression",
+                        "callee": {
+                          "type": "Identifier",
+                          "name": "Hono"
+                        },
+                        "arguments": []
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "ReturnStatement",
+                  "argument": {
+                    "type": "Identifier",
+                    "name": "endPoints"
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "layouts": {
+    "simple": {
+      "indent": "  ",
+      "lineEnd": "\n",
+      "leadingBlankLines": 0,
+      "trailingNewline": false,
+      "blankLinesBefore": [
+        0,
+        1,
+        1
+      ]
+    },
+    "sendInput": {
+      "indent": "  ",
+      "lineEnd": "\n",
+      "leadingBlankLines": 0,
+      "trailingNewline": false,
+      "blankLinesBefore": [
+        0,
+        1
+      ]
+    }
+  },
+  "handlers": {
+    "create": {
+      "method": "post",
+      "estree": {
+        "type": "Program",
+        "sourceType": "module",
+        "body": [
+          {
+            "type": "ExportDefaultDeclaration",
+            "declaration": {
+              "type": "FunctionDeclaration",
+              "id": {
+                "type": "Identifier",
+                "name": "createHandler"
+              },
+              "params": [
+                {
+                  "type": "Identifier",
+                  "name": "c"
+                }
+              ],
+              "async": true,
+              "generator": false,
+              "body": {
+                "type": "BlockStatement",
+                "body": [
+                  {
+                    "type": "ReturnStatement",
+                    "argument": {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "computed": false,
+                        "object": {
+                          "type": "Identifier",
+                          "name": "c"
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "json"
+                        }
+                      },
+                      "arguments": [
+                        {
+                          "type": "ObjectExpression",
+                          "properties": [
+                            {
+                              "type": "Property",
+                              "kind": "init",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "ok"
+                              },
+                              "value": {
+                                "type": "Literal",
+                                "value": true,
+                                "raw": "true"
+                              },
+                              "method": false,
+                              "shorthand": false,
+                              "computed": false
+                            },
+                            {
+                              "type": "Property",
+                              "kind": "init",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "action"
+                              },
+                              "value": {
+                                "type": "Literal",
+                                "value": "create",
+                                "raw": "\"create\""
+                              },
+                              "method": false,
+                              "shorthand": false,
+                              "computed": false
+                            }
+                          ]
+                        }
+                      ],
+                      "optional": false
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "layout": {
+        "indent": "  ",
+        "lineEnd": "\n",
+        "leadingBlankLines": 0,
+        "trailingNewline": false,
+        "blankLinesBefore": [
+          0
+        ]
+      }
+    },
+    "read": {
+      "method": "get",
+      "estree": {
+        "type": "Program",
+        "sourceType": "module",
+        "body": [
+          {
+            "type": "ExportDefaultDeclaration",
+            "declaration": {
+              "type": "FunctionDeclaration",
+              "id": {
+                "type": "Identifier",
+                "name": "readHandler"
+              },
+              "params": [
+                {
+                  "type": "Identifier",
+                  "name": "c"
+                }
+              ],
+              "async": true,
+              "generator": false,
+              "body": {
+                "type": "BlockStatement",
+                "body": [
+                  {
+                    "type": "ReturnStatement",
+                    "argument": {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "computed": false,
+                        "object": {
+                          "type": "Identifier",
+                          "name": "c"
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "json"
+                        }
+                      },
+                      "arguments": [
+                        {
+                          "type": "ObjectExpression",
+                          "properties": [
+                            {
+                              "type": "Property",
+                              "kind": "init",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "ok"
+                              },
+                              "value": {
+                                "type": "Literal",
+                                "value": true,
+                                "raw": "true"
+                              },
+                              "method": false,
+                              "shorthand": false,
+                              "computed": false
+                            },
+                            {
+                              "type": "Property",
+                              "kind": "init",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "action"
+                              },
+                              "value": {
+                                "type": "Literal",
+                                "value": "read",
+                                "raw": "\"read\""
+                              },
+                              "method": false,
+                              "shorthand": false,
+                              "computed": false
+                            }
+                          ]
+                        }
+                      ],
+                      "optional": false
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "layout": {
+        "indent": "  ",
+        "lineEnd": "\n",
+        "leadingBlankLines": 0,
+        "trailingNewline": false,
+        "blankLinesBefore": [
+          0
+        ]
+      }
+    },
+    "update": {
+      "method": "put",
+      "estree": {
+        "type": "Program",
+        "sourceType": "module",
+        "body": [
+          {
+            "type": "ExportDefaultDeclaration",
+            "declaration": {
+              "type": "FunctionDeclaration",
+              "id": {
+                "type": "Identifier",
+                "name": "updateHandler"
+              },
+              "params": [
+                {
+                  "type": "Identifier",
+                  "name": "c"
+                }
+              ],
+              "async": true,
+              "generator": false,
+              "body": {
+                "type": "BlockStatement",
+                "body": [
+                  {
+                    "type": "ReturnStatement",
+                    "argument": {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "computed": false,
+                        "object": {
+                          "type": "Identifier",
+                          "name": "c"
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "json"
+                        }
+                      },
+                      "arguments": [
+                        {
+                          "type": "ObjectExpression",
+                          "properties": [
+                            {
+                              "type": "Property",
+                              "kind": "init",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "ok"
+                              },
+                              "value": {
+                                "type": "Literal",
+                                "value": true,
+                                "raw": "true"
+                              },
+                              "method": false,
+                              "shorthand": false,
+                              "computed": false
+                            },
+                            {
+                              "type": "Property",
+                              "kind": "init",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "action"
+                              },
+                              "value": {
+                                "type": "Literal",
+                                "value": "update",
+                                "raw": "\"update\""
+                              },
+                              "method": false,
+                              "shorthand": false,
+                              "computed": false
+                            }
+                          ]
+                        }
+                      ],
+                      "optional": false
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "layout": {
+        "indent": "  ",
+        "lineEnd": "\n",
+        "leadingBlankLines": 0,
+        "trailingNewline": false,
+        "blankLinesBefore": [
+          0
+        ]
+      }
+    },
+    "delete": {
+      "method": "delete",
+      "estree": {
+        "type": "Program",
+        "sourceType": "module",
+        "body": [
+          {
+            "type": "ExportDefaultDeclaration",
+            "declaration": {
+              "type": "FunctionDeclaration",
+              "id": {
+                "type": "Identifier",
+                "name": "deleteHandler"
+              },
+              "params": [
+                {
+                  "type": "Identifier",
+                  "name": "c"
+                }
+              ],
+              "async": true,
+              "generator": false,
+              "body": {
+                "type": "BlockStatement",
+                "body": [
+                  {
+                    "type": "ReturnStatement",
+                    "argument": {
+                      "type": "CallExpression",
+                      "callee": {
+                        "type": "MemberExpression",
+                        "computed": false,
+                        "object": {
+                          "type": "Identifier",
+                          "name": "c"
+                        },
+                        "property": {
+                          "type": "Identifier",
+                          "name": "json"
+                        }
+                      },
+                      "arguments": [
+                        {
+                          "type": "ObjectExpression",
+                          "properties": [
+                            {
+                              "type": "Property",
+                              "kind": "init",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "ok"
+                              },
+                              "value": {
+                                "type": "Literal",
+                                "value": true,
+                                "raw": "true"
+                              },
+                              "method": false,
+                              "shorthand": false,
+                              "computed": false
+                            },
+                            {
+                              "type": "Property",
+                              "kind": "init",
+                              "key": {
+                                "type": "Identifier",
+                                "name": "action"
+                              },
+                              "value": {
+                                "type": "Literal",
+                                "value": "delete",
+                                "raw": "\"delete\""
+                              },
+                              "method": false,
+                              "shorthand": false,
+                              "computed": false
+                            }
+                          ]
+                        }
+                      ],
+                      "optional": false
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "layout": {
+        "indent": "  ",
+        "lineEnd": "\n",
+        "leadingBlankLines": 0,
+        "trailingNewline": false,
+        "blankLinesBefore": [
+          0
+        ]
+      }
+    }
+  }
+}
